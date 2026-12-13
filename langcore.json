@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "name": "アナザーシマナ LangCore Pack",
+  "characters": [
+    {
+      "id": "another-shimana",
+      "pack": "characters/another-shimana/pack.json"
+    }
+  ]
+}
